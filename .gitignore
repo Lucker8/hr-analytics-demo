@@ -1,0 +1,12 @@
+# Power BI
+*.pbix
+*.pbit
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# OS
+.DS_Store

@@ -1,0 +1,353 @@
+personIdExternal,hireDate,terminationDate,terminationReason,voluntaryTerminationFlag,fte,employmentType,gender,dateOfBirth,country,location
+100000,2023-06-07,,,,1.0,Permanent,Female,1972-11-04,US,Boston
+100001,2022-02-09,,,,1.0,Permanent,Male,1996-03-21,DK,Aarhus
+100002,2022-08-15,,,,0.8,Permanent,Female,1988-07-20,DE,Hamburg
+100003,2020-11-15,,,,0.6,Permanent,Female,1980-06-13,PL,Gdansk
+100004,2022-07-01,,,,0.6,Permanent,Female,1966-08-18,DK,Copenhagen
+100005,2021-09-02,,,,1.0,Permanent,Male,1974-09-18,DE,Hamburg
+100006,2020-09-28,,,,1.0,Permanent,Female,1997-11-13,NL,Eindhoven
+100007,2025-12-29,2026-02-01,Resignation,False,1.0,Permanent,Male,1984-03-12,US,Boston
+100008,2019-01-31,2022-07-22,Relocation,True,1.0,Permanent,Female,2004-05-13,UK,Manchester
+100009,2019-09-07,,,,1.0,Permanent,Female,2001-12-03,US,Austin
+100010,2020-05-09,,,,1.0,Permanent,Prefer not to say,2000-01-06,UK,London
+100011,2025-10-28,2026-02-01,Retirement,False,1.0,Permanent,Male,1965-08-28,UK,Manchester
+100012,2023-11-15,,,,1.0,Temporary,Male,1967-01-30,US,Boston
+100013,2025-03-18,,,,1.0,Permanent,Male,1988-09-22,PL,Warsaw
+100014,2020-05-30,,,,1.0,Permanent,Male,1978-11-20,UK,London
+100015,2024-01-29,2026-02-01,Redundancy,True,1.0,Permanent,Female,1999-07-09,DE,Munich
+100016,2021-08-08,,,,1.0,Temporary,Female,1978-01-15,DK,Aarhus
+100017,2022-06-11,,,,0.5,Intern,Male,1971-04-14,UK,Manchester
+100018,2019-01-10,2021-06-08,Retirement,True,0.6,Temporary,Female,1969-08-15,DK,Aarhus
+100019,2023-05-08,,,,1.0,Permanent,Female,1977-05-10,US,Boston
+100020,2024-11-04,,,,0.6,Temporary,Non-binary,1990-09-10,PL,Warsaw
+100021,2023-09-04,2024-11-14,Performance,True,1.0,Permanent,Male,1970-03-06,DE,Munich
+100022,2020-02-02,,,,0.8,Permanent,Female,1997-09-11,US,Boston
+100023,2022-10-04,,,,1.0,Permanent,Female,1977-05-29,DK,Aarhus
+100024,2020-11-19,,,,1.0,Permanent,Male,1977-11-11,SE,Stockholm
+100025,2025-10-17,,,,0.5,Permanent,Male,1992-03-04,DK,
+100026,2025-03-14,,,,1.0,Permanent,Female,2000-05-17,US,Austin
+100027,2020-04-23,,,,1.0,Permanent,Prefer not to say,1982-11-10,SE,Gothenburg
+100028,2022-08-04,,,,0.8,Permanent,Prefer not to say,1997-09-06,UK,Manchester
+100029,2025-08-14,,,,1.0,Temporary,Non-binary,1977-07-04,DE,Munich
+100030,2024-12-18,,,,0.8,Temporary,Male,1970-04-18,UK,London
+100031,2023-12-26,,,,1.0,Permanent,Male,1998-12-21,UK,London
+100032,2023-07-04,,,,1.0,Permanent,Female,1996-06-10,PL,Gdansk
+100033,2019-04-19,,,,1.0,Intern,Male,1995-10-12,US,Boston
+100034,2024-03-22,2026-01-18,Performance,False,1.0,Permanent,Female,2001-03-10,NL,Eindhoven
+100035,2022-05-02,,,,0.6,Permanent,Male,1985-06-05,NL,Amsterdam
+100036,2019-08-24,2024-12-21,End of contract,True,1.0,Permanent,Female,1973-02-02,PL,Gdansk
+100037,2020-09-20,2025-06-22,End of contract,True,1.0,Permanent,Female,1988-12-26,US,Boston
+100038,2022-10-23,2025-09-18,Performance,True,1.0,Permanent,Male,1988-07-09,DE,Hamburg
+100039,2024-02-13,,,,0.8,Permanent,Female,1980-10-30,PL,Warsaw
+100040,2022-07-29,,,,0.8,Permanent,Male,1991-03-11,DK,Aarhus
+100041,2023-04-26,,,,1.0,Permanent,Male,1975-10-16,SE,Gothenburg
+100042,2025-02-19,2026-02-01,Redundancy,True,1.0,Permanent,Male,1989-12-25,UK,London
+100043,2023-10-31,2025-03-28,Relocation,True,0.6,Permanent,Male,1997-07-19,DK,Copenhagen
+100044,2021-07-18,,,,1.0,Permanent,Male,1968-12-12,UK,London
+100045,2023-07-13,,,,1.0,Permanent,Male,1983-08-08,DK,Aarhus
+100046,2023-03-19,,,,1.0,Temporary,Non-binary,1992-02-10,US,Austin
+100047,2019-10-06,,,,1.0,Temporary,Non-binary,1967-02-06,NL,Eindhoven
+100048,2019-06-02,,,,0.6,Permanent,Female,1990-11-29,NL,Amsterdam
+100049,2023-08-25,,,,0.8,Contractor,Female,2002-06-02,UK,London
+100050,2021-09-23,,,,1.0,Permanent,Female,1998-10-12,SE,Stockholm
+100051,2023-03-19,2025-12-22,End of contract,True,1.0,Permanent,Female,1993-02-07,UK,London
+100052,2021-04-10,,,,1.0,Permanent,Female,1997-12-11,DK,Copenhagen
+100053,2020-08-03,,,,1.0,Permanent,Male,1979-10-31,SE,Stockholm
+100054,2020-01-22,,,,1.0,Permanent,Female,1978-06-01,SE,Stockholm
+100055,2021-09-08,,,,1.0,Permanent,Female,1968-06-05,US,Austin
+100056,2024-09-30,,,,1.0,Permanent,Male,1994-08-09,DK,Copenhagen
+100057,2021-10-28,,,,0.8,Permanent,Female,1977-11-22,NL,Amsterdam
+100058,2021-09-02,,,,1.0,Temporary,Female,2000-07-23,PL,Warsaw
+100059,2023-01-19,,,,0.8,Permanent,Prefer not to say,1984-02-08,SE,Gothenburg
+100060,2025-11-22,,,,1.0,Permanent,Male,2001-08-11,DK,Copenhagen
+100061,2021-10-05,,,,0.6,Permanent,Male,1970-09-01,PL,Gdansk
+100062,2023-02-26,,,,1.0,Permanent,Female,1971-08-16,DE,Hamburg
+100063,2022-02-04,,,,0.6,Permanent,Female,1979-03-24,DK,Copenhagen
+100064,2023-04-06,,,,1.0,Contractor,Prefer not to say,1966-02-04,US,Boston
+100065,2022-02-20,,,,1.0,Permanent,Male,1985-03-02,DK,Copenhagen
+100066,2023-06-29,,,,0.8,Permanent,Female,1991-09-07,NL,Amsterdam
+100067,2022-11-08,,,,1.0,Permanent,Male,1992-02-17,UK,Manchester
+100068,2023-10-06,,,,1.0,Permanent,Female,1973-10-20,UK,London
+100069,2025-09-26,,,,1.0,Intern,Male,1971-09-26,SE,Stockholm
+100070,2020-01-23,,,,1.0,Contractor,Female,1988-02-11,UK,London
+100071,2022-12-15,,,,1.0,Permanent,Female,1990-12-15,NL,Eindhoven
+100072,2022-02-06,,,,1.0,Permanent,Female,2003-09-27,PL,Warsaw
+100073,2021-07-09,2024-10-23,Retirement,True,1.0,Permanent,Female,2001-09-23,UK,Manchester
+100074,2020-09-08,,,,1.0,Permanent,Male,1980-07-21,PL,Gdansk
+100075,2019-05-15,,,,1.0,Permanent,Non-binary,1971-08-19,PL,Gdansk
+100076,2021-11-01,2025-09-30,Performance,False,0.8,Temporary,Male,1975-05-14,NL,Eindhoven
+100077,2024-10-25,,,,1.0,Temporary,Male,2001-02-22,SE,Stockholm
+100078,2019-09-06,,,,1.0,Permanent,Female,1983-09-20,DE,Hamburg
+100079,2021-11-10,,,,0.5,Permanent,Female,2005-09-16,UK,London
+100080,2025-10-25,,,,1.0,Permanent,Non-binary,1991-12-13,DE,Munich
+100081,2025-09-13,,,,1.0,Permanent,Prefer not to say,1989-05-26,NL,Amsterdam
+100082,2020-07-06,,,,1.0,Permanent,Male,1969-02-22,UK,London
+100083,2019-01-20,,,,1.0,Permanent,Male,1989-03-22,SE,Stockholm
+100084,2023-09-24,,,,1.0,Permanent,Prefer not to say,1980-08-09,DE,Munich
+100085,2019-02-06,,,,0.8,Intern,Prefer not to say,1999-08-05,US,Austin
+100086,2021-02-11,,,,1.0,Permanent,Female,1970-06-26,DE,Munich
+100087,2022-07-02,,,,0.8,Permanent,Male,1972-11-15,US,Boston
+100088,2025-02-26,,,,0.5,Permanent,Female,1992-02-29,UK,London
+100089,2019-08-27,,,,1.0,Contractor,Male,1992-11-23,NL,Eindhoven
+100090,2023-08-31,2025-07-07,Retirement,True,1.0,Permanent,Male,1999-01-20,UK,Manchester
+100091,2022-10-02,,,,1.0,Permanent,Female,1986-07-06,DK,Copenhagen
+100092,2019-12-05,,,,1.0,Permanent,Female,1980-06-14,DE,Hamburg
+100093,2024-12-14,2026-02-01,Relocation,True,1.0,Permanent,Male,1977-07-18,US,Boston
+100094,2024-12-13,2026-02-01,Relocation,False,0.6,Permanent,Male,1980-03-29,SE,Stockholm
+100095,2022-05-26,2023-12-21,Performance,False,1.0,Intern,Male,1992-03-06,SE,Gothenburg
+100096,2025-08-27,,,,0.8,Permanent,Female,1987-02-14,PL,Warsaw
+100097,2023-04-10,2025-06-13,Performance,False,1.0,Permanent,Female,1977-02-19,PL,Warsaw
+100098,2025-05-13,,,,1.0,Permanent,Male,1973-10-26,PL,Gdansk
+100099,2025-10-06,,,,1.0,Intern,Prefer not to say,1994-02-21,NL,Amsterdam
+100100,2023-01-05,,,,0.8,Permanent,Male,1975-02-22,DK,Aarhus
+100101,2020-12-23,,,,1.0,Temporary,Female,1973-07-26,DE,Munich
+100102,2020-01-10,,,,1.0,Intern,Male,1978-07-11,DE,Hamburg
+100103,2022-12-18,2025-06-14,Retirement,True,0.6,Permanent,Prefer not to say,1999-12-31,NL,Eindhoven
+100104,2020-05-10,,,,1.0,Permanent,Male,1983-10-03,US,Austin
+100105,2024-04-13,,,,1.0,Permanent,Non-binary,1989-05-20,DE,Munich
+100106,2025-07-14,,,,1.0,Permanent,Female,1968-05-05,NL,Eindhoven
+100107,2020-09-23,,,,1.0,Permanent,Female,1979-02-15,DE,Munich
+100108,2022-11-21,,,,1.0,Temporary,Male,1995-11-12,PL,Warsaw
+100109,2019-05-07,,,,1.0,Permanent,Male,1996-09-08,US,Boston
+100110,2020-04-09,,,,0.8,Permanent,Male,1988-09-28,US,Austin
+100111,2021-08-28,,,,1.0,Permanent,Female,2000-12-05,DE,Hamburg
+100112,2025-03-23,,,,1.0,Permanent,Female,1977-04-15,DE,Munich
+100113,2025-10-29,,,,0.8,Permanent,Female,1971-09-29,US,Boston
+100114,2023-07-09,,,,1.0,Permanent,Male,1968-03-07,NL,Eindhoven
+100115,2023-02-09,,,,1.0,Permanent,Non-binary,1973-03-07,PL,Warsaw
+100116,2023-01-05,,,,1.0,Permanent,Female,1996-04-16,DK,Aarhus
+100117,2019-06-05,,,,1.0,Permanent,Male,2002-01-24,US,Austin
+100118,2021-08-25,,,,1.0,Temporary,Female,1970-05-17,DE,Hamburg
+100119,2025-12-04,,,,1.0,Permanent,Male,1985-07-30,NL,Amsterdam
+100120,2021-11-22,,,,1.0,Permanent,Male,1970-06-18,DK,Copenhagen
+100121,2020-07-02,,,,1.0,Permanent,Female,1999-08-20,NL,Amsterdam
+100122,2020-09-07,,,,1.0,Permanent,Female,1970-05-11,US,Boston
+100123,2024-01-09,,,,0.8,Permanent,Female,1991-04-07,US,Boston
+100124,2019-04-08,,,,1.0,Permanent,Female,1968-05-01,NL,Amsterdam
+100125,2025-10-29,,,,1.0,Permanent,Male,1995-04-08,UK,Manchester
+100126,2025-03-03,,,,1.0,Permanent,Female,2002-03-01,NL,Eindhoven
+100127,2022-12-30,,,,1.0,Contractor,Male,1994-12-31,DE,Hamburg
+100128,2022-04-18,,,,1.0,Intern,Female,1976-01-15,SE,Gothenburg
+100129,2024-05-12,2026-02-01,Relocation,True,0.6,Permanent,Male,1999-07-09,DK,Copenhagen
+100130,2022-11-09,,,,1.0,Permanent,Male,1977-07-25,DE,Munich
+100131,2022-05-12,,,,0.6,Permanent,Female,1995-11-27,UK,Manchester
+100132,2021-04-08,,,,0.5,Permanent,Female,1999-02-23,UK,London
+100133,2022-02-23,,,,1.0,Contractor,Male,1984-11-25,DK,Copenhagen
+100134,2024-04-16,,,,0.8,Permanent,Male,1990-06-02,UK,Manchester
+100135,2019-05-22,2020-05-26,Redundancy,True,0.8,Permanent,Non-binary,2000-01-22,UK,Manchester
+100136,2019-03-06,2025-12-27,Relocation,True,1.0,Permanent,Male,1972-09-03,NL,Eindhoven
+100137,2024-01-27,,,,1.0,Permanent,Female,1965-10-21,DK,Aarhus
+100138,2021-08-15,,,,1.0,Permanent,Male,1982-10-30,PL,Gdansk
+100139,2024-08-29,,,,0.6,Contractor,Male,1972-06-08,DE,Hamburg
+100140,2019-03-20,2021-10-08,Retirement,False,1.0,Permanent,Male,2001-03-29,PL,Gdansk
+100141,2025-05-22,2026-02-01,Resignation,True,1.0,Permanent,Female,2000-07-15,DE,Munich
+100142,2019-11-13,,,,1.0,Permanent,Male,1980-05-23,PL,Gdansk
+100143,2021-12-05,,,,0.8,Intern,Male,1977-08-30,DE,Munich
+100144,2025-10-23,,,,0.8,Permanent,Male,1994-02-23,NL,Amsterdam
+100145,2019-10-07,,,,1.0,Permanent,Male,1983-08-03,SE,Gothenburg
+100146,2023-08-19,,,,0.8,Intern,Female,1968-12-20,PL,Warsaw
+100147,2024-02-16,,,,1.0,Contractor,Male,1992-03-01,DK,Aarhus
+100148,2022-01-06,,,,1.0,Intern,Male,1994-10-27,US,Austin
+100149,2019-07-23,2022-07-19,Performance,True,1.0,Intern,Male,1967-11-16,DE,Hamburg
+100150,2022-09-09,2025-07-25,Resignation,False,1.0,Permanent,Male,1996-11-01,DE,Hamburg
+100151,2022-01-19,,,,1.0,Permanent,Female,1986-11-21,DE,Munich
+100152,2025-02-22,,,,1.0,Permanent,Non-binary,1998-11-09,DK,Aarhus
+100153,2023-10-21,2026-02-01,Redundancy,True,0.5,Permanent,Non-binary,1999-11-08,NL,Amsterdam
+100154,2021-06-04,,,,1.0,Contractor,Male,1992-08-23,UK,Manchester
+100155,2019-05-30,,,,1.0,Permanent,Female,1978-09-03,UK,London
+100156,2023-02-27,,,,1.0,Permanent,Male,1980-03-14,DK,Aarhus
+100157,2020-12-20,,,,1.0,Permanent,Female,1994-09-10,DK,Copenhagen
+100158,2023-10-25,,,,0.6,Permanent,Male,1967-08-20,DE,Hamburg
+100159,2025-01-30,,,,0.8,Permanent,Non-binary,1974-06-22,UK,London
+100160,2021-07-03,2024-01-12,Retirement,True,0.8,Permanent,Female,1986-04-09,NL,Eindhoven
+100161,2025-05-12,,,,1.0,Intern,Male,2003-08-28,US,Boston
+100162,2022-08-28,,,,1.0,Permanent,Male,1996-01-21,PL,Gdansk
+100163,2022-09-27,,,,1.0,Permanent,Female,1998-06-09,PL,Warsaw
+100164,2024-05-22,,,,0.8,Intern,Non-binary,1972-10-28,UK,Manchester
+100165,2024-07-22,,,,1.0,Temporary,Male,1976-06-30,UK,Manchester
+100166,2025-05-27,,,,1.0,Permanent,Female,1975-12-01,DE,Hamburg
+100167,2026-01-13,,,,1.0,Intern,Female,1995-09-25,DE,Hamburg
+100168,2020-01-24,,,,1.0,Contractor,Male,1986-12-25,NL,Amsterdam
+100169,2021-11-27,,,,1.0,Permanent,Female,1973-08-28,NL,Amsterdam
+100170,2025-07-28,,,,1.0,Permanent,Male,1995-09-07,DK,Copenhagen
+100171,2021-03-02,,,,1.0,Intern,Female,1991-03-03,NL,Amsterdam
+100172,2019-01-14,,,,1.0,Contractor,Male,2001-10-05,PL,Warsaw
+100173,2023-01-21,,,,0.6,Permanent,Female,1987-11-28,DK,Copenhagen
+100174,2024-04-20,2026-02-01,Performance,False,0.8,Permanent,Male,1970-02-26,DK,Aarhus
+100175,2024-03-26,,,,0.8,Intern,Male,2001-06-07,DK,Copenhagen
+100176,2024-09-15,2026-02-01,End of contract,True,1.0,Permanent,Male,1972-07-22,DE,Hamburg
+100177,2023-07-14,,,,1.0,Permanent,Female,1967-04-04,US,Boston
+100178,2019-12-18,,,,1.0,Permanent,Female,1997-10-13,DK,Copenhagen
+100179,2024-12-18,,,,0.6,Permanent,Male,1983-06-24,DK,Copenhagen
+100180,2021-12-13,,,,1.0,Intern,Prefer not to say,1991-06-05,DK,Copenhagen
+100181,2024-12-19,,,,1.0,Permanent,Male,1970-04-26,NL,Eindhoven
+100182,2024-09-27,2026-02-01,Relocation,True,1.0,Permanent,Non-binary,1994-07-24,DK,Copenhagen
+100183,2025-10-31,,,,1.0,Permanent,Male,1981-08-14,NL,Amsterdam
+100184,2019-02-06,,,,1.0,Permanent,Male,2005-11-13,DK,Copenhagen
+100185,2025-02-05,,,,1.0,Contractor,Female,1991-01-28,DE,Hamburg
+100186,2023-06-05,,,,1.0,Permanent,Female,2003-07-05,UK,London
+100187,2022-06-02,,,,1.0,Permanent,Male,1997-07-04,DK,Aarhus
+100188,2024-08-01,,,,1.0,Contractor,Female,1999-07-26,PL,Gdansk
+100189,2025-09-15,,,,1.0,Permanent,Female,1968-08-10,NL,Eindhoven
+100190,2022-08-12,,,,1.0,Permanent,Male,1996-11-11,NL,Amsterdam
+100191,2019-08-13,,,,1.0,Intern,Female,1989-09-25,UK,London
+100192,2024-02-10,,,,0.8,Permanent,Female,1981-03-13,DK,Aarhus
+100193,2020-08-16,,,,1.0,Contractor,Female,1977-10-22,US,Boston
+100194,2020-08-05,,,,1.0,Intern,Male,1991-04-17,US,Austin
+100195,2020-05-11,,,,0.6,Permanent,Male,1973-02-09,PL,Gdansk
+100196,2020-05-25,2024-03-15,End of contract,True,0.8,Permanent,Male,1972-07-25,DK,Copenhagen
+100197,2025-05-29,,,,0.8,Permanent,Male,2000-11-02,PL,Gdansk
+100198,2021-07-22,,,,1.0,Permanent,Male,1996-02-21,PL,Warsaw
+100199,2019-10-01,,,,0.8,Permanent,Female,1989-03-26,UK,Manchester
+100200,2020-04-06,,,,1.0,Permanent,Female,1996-01-25,DK,Copenhagen
+100201,2021-10-12,2024-10-11,Redundancy,True,0.5,Permanent,Male,1978-03-22,US,Boston
+100202,2021-06-09,,,,0.6,Permanent,Prefer not to say,1994-07-29,US,Boston
+100203,2021-03-08,,,,1.0,Permanent,Female,1973-06-08,DK,Aarhus
+100204,2025-09-04,2026-02-01,Relocation,True,0.8,Intern,Female,1983-03-28,DE,Munich
+100205,2025-02-06,,,,1.0,Intern,Prefer not to say,1971-01-12,DK,Aarhus
+100206,2023-01-14,,,,0.8,Permanent,Male,1980-07-04,US,Boston
+100207,2025-12-12,,,,1.0,Permanent,Male,1978-12-15,US,Boston
+100208,2021-05-24,,,,0.5,Permanent,Male,1982-03-19,US,Boston
+100209,2019-12-20,,,,0.8,Permanent,Male,1984-07-14,PL,Warsaw
+100210,2020-11-29,,,,1.0,Permanent,Non-binary,1966-05-15,PL,Gdansk
+100211,2019-08-18,,,,1.0,Contractor,Female,1979-01-13,PL,Gdansk
+100212,2025-09-14,2026-02-01,Retirement,True,1.0,Permanent,Male,1999-08-14,SE,Stockholm
+100213,2020-07-17,,,,0.8,Permanent,Male,1982-10-07,US,Boston
+100214,2022-02-17,,,,1.0,Contractor,Female,1987-03-28,PL,Warsaw
+100215,2020-06-04,,,,0.5,Permanent,Male,1969-03-21,DE,Munich
+100216,2025-11-26,,,,1.0,Temporary,Female,1980-11-21,SE,Gothenburg
+100217,2020-02-11,,,,0.5,Permanent,Male,2004-10-05,DK,Copenhagen
+100218,2022-08-18,,,,0.8,Temporary,Male,1987-06-21,UK,Manchester
+100219,2025-09-10,,,,1.0,Temporary,Female,1965-10-31,PL,Warsaw
+100220,2022-09-02,,,,1.0,Intern,Prefer not to say,1994-08-03,NL,Eindhoven
+100221,2025-05-01,,,,1.0,Contractor,Male,1996-07-25,US,Boston
+100222,2025-04-24,2026-02-01,Retirement,False,1.0,Permanent,Male,1980-08-22,UK,Manchester
+100223,2024-05-29,,,,1.0,Contractor,Female,1966-04-24,DE,Munich
+100224,2024-03-25,,,,0.8,Permanent,Female,1999-01-21,DK,Copenhagen
+100225,2023-01-23,,,,0.6,Permanent,Male,1975-05-08,DK,
+100226,2023-02-02,2025-09-26,Retirement,True,1.0,Permanent,Prefer not to say,2002-09-12,DK,Copenhagen
+100227,2024-11-08,,,,0.6,Permanent,Male,1979-11-25,DE,Munich
+100228,2022-01-02,,,,1.0,Permanent,Non-binary,1980-11-19,NL,Amsterdam
+100229,2025-08-29,,,,0.6,Permanent,Female,1997-07-13,US,Austin
+100230,2025-03-08,,,,0.6,Temporary,Non-binary,1970-08-26,DE,Hamburg
+100231,2021-08-20,2023-05-05,Redundancy,False,1.0,Permanent,Male,1966-03-19,US,Austin
+100232,2021-11-24,,,,0.6,Contractor,Male,1996-03-05,PL,Warsaw
+100233,2024-01-12,,,,0.8,Permanent,Female,2002-12-16,US,Austin
+100234,2025-07-01,,,,0.8,Permanent,Male,2005-09-17,NL,Amsterdam
+100235,2019-09-06,,,,0.8,Intern,Female,1970-04-11,DK,Aarhus
+100236,2019-06-26,,,,1.0,Intern,Male,1971-01-26,UK,Manchester
+100237,2020-09-30,,,,1.0,Temporary,Male,1978-11-20,DE,Munich
+100238,2022-01-10,2024-08-09,Performance,True,1.0,Permanent,Male,1994-03-22,DK,Copenhagen
+100239,2020-02-23,,,,0.6,Permanent,Female,2002-05-27,UK,London
+100240,2022-08-29,,,,0.6,Intern,Female,1998-11-03,PL,
+100241,2022-10-24,,,,1.0,Permanent,Female,1980-05-09,DK,Copenhagen
+100242,2025-09-11,,,,0.8,Temporary,Male,2002-09-29,DE,Hamburg
+100243,2024-04-02,,,,1.0,Temporary,Female,1975-07-07,US,Austin
+100244,2020-10-07,2025-07-21,Relocation,True,1.0,Permanent,Female,1970-01-22,DE,Munich
+100245,2024-07-15,,,,1.0,Intern,Female,1982-10-29,UK,London
+100246,2024-09-04,,,,1.0,Permanent,Male,1968-10-06,DK,Copenhagen
+100247,2023-10-15,,,,1.0,Temporary,Male,1992-10-28,UK,Manchester
+100248,2023-10-06,,,,1.0,Permanent,Male,2005-07-03,DK,Copenhagen
+100249,2021-03-08,,,,1.0,Permanent,Male,1969-05-25,SE,Gothenburg
+100250,2024-01-19,,,,1.0,Permanent,Prefer not to say,1969-10-15,DK,Copenhagen
+100251,2019-12-13,,,,0.8,Permanent,Non-binary,1972-04-27,SE,Stockholm
+100252,2023-06-08,2024-03-22,End of contract,True,1.0,Permanent,Male,1972-04-01,US,Austin
+100253,2025-06-27,,,,1.0,Permanent,Female,1986-12-06,DK,Aarhus
+100254,2025-11-03,,,,1.0,Contractor,Prefer not to say,1988-07-28,DE,Hamburg
+100255,2021-02-05,,,,1.0,Contractor,Female,2003-12-23,UK,London
+100256,2021-05-05,,,,1.0,Permanent,Male,1983-04-19,PL,Gdansk
+100257,2023-05-12,,,,0.6,Contractor,Female,2003-01-01,DE,Hamburg
+100258,2021-10-21,2025-07-20,Performance,False,0.5,Permanent,Male,1995-10-08,PL,Gdansk
+100259,2024-02-24,,,,0.6,Permanent,Female,2000-01-19,NL,Eindhoven
+100260,2020-06-05,2024-09-04,Resignation,True,1.0,Intern,Female,1972-10-24,US,Austin
+100261,2020-03-10,2025-07-12,Performance,True,0.8,Permanent,Female,1983-08-18,DE,Munich
+100262,2019-05-11,,,,1.0,Permanent,Male,2002-06-29,UK,London
+100263,2022-04-22,,,,1.0,Intern,Male,1995-10-23,PL,Gdansk
+100264,2020-07-01,,,,1.0,Permanent,Male,1973-11-27,UK,Manchester
+100265,2021-02-09,,,,0.6,Permanent,Female,1999-09-05,DE,Munich
+100266,2025-06-12,,,,0.6,Intern,Female,1996-07-14,UK,Manchester
+100267,2024-09-25,,,,1.0,Permanent,Male,1971-01-02,PL,Warsaw
+100268,2024-11-30,,,,1.0,Intern,Male,1967-10-10,DE,Munich
+100269,2023-03-06,,,,0.6,Permanent,Male,1975-08-12,DK,Copenhagen
+100270,2019-10-17,,,,0.5,Temporary,Prefer not to say,1984-05-30,US,Boston
+100271,2024-04-04,,,,1.0,Intern,Male,1971-04-20,UK,Manchester
+100272,2023-04-02,,,,1.0,Permanent,Female,1966-05-03,DK,Copenhagen
+100273,2025-05-26,,,,1.0,Permanent,Male,1969-07-09,UK,Manchester
+100274,2022-05-17,,,,1.0,Permanent,Female,1977-11-13,DE,Hamburg
+100275,2020-03-21,,,,1.0,Permanent,Male,1980-12-24,NL,Eindhoven
+100276,2023-03-10,2025-08-05,Resignation,True,1.0,Permanent,Male,1977-10-20,US,Boston
+100277,2022-03-19,,,,1.0,Permanent,Male,1983-05-04,NL,Amsterdam
+100278,2023-08-23,,,,1.0,Permanent,Non-binary,1994-07-06,DE,Munich
+100279,2021-08-24,,,,1.0,Temporary,Male,1975-02-28,DE,Hamburg
+100280,2021-02-27,2025-12-21,End of contract,True,1.0,Permanent,Female,1983-08-28,DK,Copenhagen
+100281,2019-11-18,,,,0.5,Permanent,Male,1994-11-19,DK,Aarhus
+100282,2025-10-08,2026-02-01,Relocation,True,1.0,Permanent,Male,1967-05-01,DE,Hamburg
+100283,2024-04-25,,,,0.8,Permanent,Male,2003-07-14,DK,Aarhus
+100284,2022-04-13,,,,0.8,Temporary,Male,2005-10-23,DK,Copenhagen
+100285,2020-08-25,,,,1.0,Permanent,Non-binary,1976-11-24,NL,Amsterdam
+100286,2023-06-04,,,,1.0,Permanent,Male,2001-06-09,DK,Copenhagen
+100287,2021-11-26,,,,1.0,Permanent,Female,1975-05-14,UK,Manchester
+100288,2023-06-22,2024-11-06,Resignation,False,1.0,Permanent,Female,2002-07-27,US,Boston
+100289,2019-08-21,2023-09-16,Resignation,True,0.8,Intern,Male,1992-01-25,DE,Hamburg
+100290,2020-04-17,,,,0.8,Permanent,Female,1975-02-10,SE,Gothenburg
+100291,2024-03-05,,,,1.0,Permanent,Female,1967-07-17,SE,Gothenburg
+100292,2019-06-09,,,,0.5,Permanent,Female,1981-02-27,DK,Copenhagen
+100293,2023-10-09,,,,0.6,Permanent,Female,1995-07-11,DK,Aarhus
+100294,2021-11-24,2024-08-21,Redundancy,True,1.0,Contractor,Female,1974-04-26,US,Boston
+100295,2019-01-09,,,,1.0,Permanent,Female,1986-02-08,NL,Amsterdam
+100296,2024-05-19,,,,1.0,Permanent,Male,1970-02-14,UK,Manchester
+100297,2023-12-05,2026-02-01,Performance,False,0.6,Temporary,Female,1982-06-03,DK,Aarhus
+100298,2024-09-27,,,,1.0,Temporary,Male,1966-05-10,PL,Warsaw
+100299,2025-04-22,,,,0.6,Permanent,Prefer not to say,2005-06-11,US,Austin
+100300,2024-02-21,,,,1.0,Intern,Male,1985-08-21,US,Boston
+100301,2024-12-03,,,,0.5,Permanent,Male,1999-07-11,DK,Copenhagen
+100302,2019-10-19,,,,1.0,Permanent,Male,1970-01-18,SE,Gothenburg
+100303,2025-06-20,2026-02-01,Resignation,False,1.0,Temporary,Prefer not to say,1971-11-20,DE,Munich
+100304,2025-06-07,,,,1.0,Intern,Female,1972-03-25,UK,Manchester
+100305,2023-11-21,,,,1.0,Permanent,Female,1988-04-28,DK,Copenhagen
+100306,2024-08-24,,,,0.8,Permanent,Prefer not to say,2000-04-12,DE,Munich
+100307,2024-03-21,,,,1.0,Permanent,Male,1989-11-24,UK,Manchester
+100308,2025-03-07,,,,1.0,Permanent,Prefer not to say,1984-11-08,NL,Eindhoven
+100309,2025-04-06,,,,1.0,Permanent,Female,2003-08-16,NL,Amsterdam
+100310,2022-09-07,,,,0.6,Intern,Female,1972-07-13,US,Boston
+100311,2024-09-30,2025-01-14,End of contract,False,1.0,Intern,Non-binary,1971-10-04,DE,Hamburg
+100312,2025-06-13,,,,1.0,Temporary,Female,1992-06-19,DK,Copenhagen
+100313,2021-02-03,,,,0.6,Contractor,Male,2000-01-10,DE,Munich
+100314,2019-04-30,,,,1.0,Permanent,Prefer not to say,1975-11-26,DK,Copenhagen
+100315,2020-03-13,2023-11-21,Redundancy,True,0.8,Temporary,Female,1975-09-11,DK,Aarhus
+100316,2019-03-19,,,,0.5,Permanent,Prefer not to say,1986-08-09,SE,Stockholm
+100317,2022-01-22,,,,1.0,Temporary,Female,1996-11-27,US,Boston
+100318,2019-02-21,2023-05-05,Retirement,True,1.0,Permanent,Female,1976-08-08,SE,Stockholm
+100319,2020-10-28,,,,0.8,Permanent,Female,1998-10-14,PL,Gdansk
+100320,2020-10-12,2022-12-26,Resignation,True,0.8,Intern,Male,1986-03-01,DE,Munich
+100321,2023-12-23,,,,0.8,Permanent,Male,1993-11-28,SE,Stockholm
+100322,2020-10-01,2023-09-26,Resignation,True,1.0,Permanent,Non-binary,1990-10-09,UK,London
+100323,2025-09-08,,,,1.0,Permanent,Female,1984-09-16,PL,Warsaw
+100324,2020-04-27,,,,0.8,Intern,Female,1986-12-26,UK,London
+100325,2025-11-04,,,,1.0,Permanent,Female,2005-10-16,SE,Gothenburg
+100326,2022-12-29,,,,1.0,Intern,Male,1981-03-22,DK,Aarhus
+100327,2020-09-19,,,,1.0,Permanent,Male,2003-09-29,PL,Warsaw
+100328,2019-04-11,,,,1.0,Permanent,Male,1997-06-04,NL,Eindhoven
+100329,2021-02-25,,,,1.0,Permanent,Male,1972-06-24,DK,Aarhus
+100330,2023-02-27,2025-11-07,Performance,True,0.8,Permanent,Male,2000-10-23,PL,Warsaw
+100331,2019-10-08,,,,1.0,Intern,Female,1980-09-15,UK,London
+100332,2020-03-02,,,,0.8,Intern,Female,1972-05-10,DK,Copenhagen
+100333,2019-10-23,,,,1.0,Permanent,Prefer not to say,1975-05-16,SE,Gothenburg
+100334,2023-10-10,,,,1.0,Temporary,Female,1970-08-04,UK,Manchester
+100335,2019-08-15,2021-07-11,Relocation,True,1.0,Permanent,Prefer not to say,1978-12-02,NL,Amsterdam
+100336,2019-02-24,,,,0.8,Permanent,Male,1969-08-23,DE,Munich
+100337,2022-03-18,,,,1.0,Temporary,Female,1987-04-23,DE,Hamburg
+100338,2021-03-09,,,,1.0,Intern,Female,2005-03-01,SE,Gothenburg
+100339,2023-01-06,,,,0.5,Permanent,Female,2004-07-13,PL,Gdansk
+100340,2025-08-10,,,,1.0,Intern,Female,2003-08-10,SE,Gothenburg
+100341,2025-01-14,2026-02-01,Relocation,True,1.0,Permanent,Male,1974-12-29,DK,Copenhagen
+100342,2022-10-16,,,,0.6,Permanent,Male,1974-06-17,UK,London
+100343,2023-07-12,,,,1.0,Temporary,Male,1992-10-21,US,Austin
+100344,2024-09-18,,,,0.6,Permanent,Male,2004-10-07,DK,Copenhagen
+100345,2022-01-29,,,,1.0,Permanent,Female,1998-11-13,DE,Hamburg
+100346,2023-08-20,,,,0.5,Permanent,Female,1973-07-10,DK,Aarhus
+100347,2020-07-10,,,,1.0,Permanent,Prefer not to say,1995-03-12,US,Austin
+100348,2023-04-20,,,,0.8,Temporary,Female,1985-10-07,US,Austin
+100349,2020-09-01,,,,1.0,Temporary,Male,1983-02-19,DK,Aarhus
+100192,2024-02-10,,,,0.8,Permanent,Female,1981-03-13,DK,Aarhus
+100256,2021-05-05,,,,1.0,Permanent,Male,1983-04-19,PL,Gdansk

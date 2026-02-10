@@ -1,0 +1,215 @@
+personIdExternal,moveDate,moveType
+100000,2024-08-07,Promotion
+100001,2025-07-08,Promotion
+100003,2022-09-21,Department change
+100006,2022-06-20,Department change
+100009,2021-11-11,Lateral move
+100009,2023-06-16,Promotion
+100013,2025-12-08,Promotion
+100014,2021-10-19,Lateral move
+100017,2024-09-18,Location change
+100020,2026-01-01,Lateral move
+100021,2025-07-30,Location change
+100021,2025-09-17,Promotion
+100022,2023-09-05,Promotion
+100024,2025-10-15,Department change
+100026,2025-09-18,Department change
+100028,2024-11-23,Location change
+100029,2026-01-03,Department change
+100029,2026-01-17,Promotion
+100033,2021-01-12,Department change
+100034,2024-07-29,Lateral move
+100034,2025-05-06,Department change
+100035,2024-08-11,Lateral move
+100036,2020-06-16,Location change
+100036,2025-03-05,Department change
+100039,2024-07-16,Location change
+100040,2025-07-30,Lateral move
+100040,2026-01-21,Lateral move
+100042,2025-10-10,Lateral move
+100043,2024-03-17,Promotion
+100043,2025-12-13,Lateral move
+100044,2025-03-12,Location change
+100045,2024-03-01,Lateral move
+100045,2024-09-10,Promotion
+100046,2024-09-30,Lateral move
+100049,2025-04-29,Promotion
+100050,2022-04-04,Promotion
+100050,2025-06-29,Lateral move
+100051,2025-05-05,Promotion
+100052,2023-08-13,Location change
+100052,2025-11-06,Promotion
+100053,2021-10-14,Department change
+100053,2024-03-30,Location change
+100056,2025-03-14,Promotion
+100056,2025-05-23,Promotion
+100057,2024-11-10,Lateral move
+100059,2024-10-30,Department change
+100061,2024-05-07,Location change
+100064,2023-09-05,Department change
+100064,2025-12-02,Lateral move
+100065,2023-05-14,Location change
+100068,2025-01-24,Department change
+100068,2025-12-07,Department change
+100069,2026-01-27,Lateral move
+100070,2023-06-03,Lateral move
+100071,2025-01-05,Location change
+100073,2025-06-08,Department change
+100076,2022-05-05,Location change
+100076,2026-01-30,Promotion
+100077,2025-09-27,Promotion
+100077,2025-12-17,Lateral move
+100079,2026-01-17,Department change
+100082,2021-07-24,Department change
+100082,2024-11-15,Lateral move
+100085,2021-10-02,Location change
+100085,2024-09-23,Department change
+100089,2020-03-18,Lateral move
+100089,2020-04-28,Lateral move
+100090,2024-07-15,Department change
+100090,2024-09-24,Lateral move
+100092,2021-04-16,Department change
+100096,2025-12-30,Department change
+100096,2026-01-10,Promotion
+100097,2026-02-01,Promotion
+100100,2025-07-28,Promotion
+100101,2023-07-01,Lateral move
+100102,2025-08-06,Lateral move
+100104,2022-02-25,Location change
+100104,2023-01-29,Promotion
+100106,2025-12-09,Lateral move
+100107,2023-02-04,Promotion
+100108,2025-09-14,Promotion
+100112,2025-12-07,Location change
+100112,2026-01-27,Lateral move
+100114,2024-01-12,Promotion
+100115,2025-02-10,Promotion
+100115,2026-01-03,Department change
+100120,2022-10-01,Location change
+100121,2021-07-03,Location change
+100122,2021-11-08,Promotion
+100122,2025-09-05,Location change
+100124,2020-03-13,Promotion
+100124,2021-12-24,Location change
+100127,2024-04-09,Lateral move
+100129,2024-11-30,Lateral move
+100130,2023-04-05,Department change
+100131,2024-09-14,Promotion
+100134,2025-05-25,Promotion
+100134,2025-12-31,Promotion
+100138,2023-08-12,Lateral move
+100139,2025-05-06,Department change
+100139,2026-01-22,Promotion
+100143,2024-02-20,Promotion
+100145,2023-07-23,Promotion
+100147,2025-02-21,Promotion
+100148,2025-06-27,Lateral move
+100154,2024-03-10,Department change
+100156,2025-12-14,Promotion
+100159,2025-12-11,Promotion
+100165,2025-02-28,Location change
+100166,2025-12-10,Lateral move
+100166,2026-01-12,Location change
+100168,2025-02-24,Department change
+100169,2024-03-27,Department change
+100169,2024-12-02,Promotion
+100170,2025-11-27,Location change
+100170,2025-12-12,Location change
+100173,2025-01-04,Promotion
+100181,2025-05-13,Lateral move
+100184,2019-11-06,Promotion
+100187,2024-07-23,Lateral move
+100191,2022-05-06,Promotion
+100191,2025-05-12,Department change
+100192,2025-07-02,Promotion
+100192,2025-10-29,Promotion
+100193,2023-04-30,Location change
+100193,2024-08-27,Lateral move
+100194,2024-02-22,Promotion
+100196,2021-09-14,Lateral move
+100196,2023-06-22,Department change
+100198,2022-02-25,Lateral move
+100199,2023-08-31,Location change
+100202,2024-06-28,Promotion
+100205,2025-10-14,Lateral move
+100206,2024-05-30,Department change
+100206,2025-12-07,Location change
+100208,2024-03-02,Location change
+100209,2026-01-22,Lateral move
+100210,2021-07-01,Department change
+100213,2024-02-19,Promotion
+100214,2022-11-14,Lateral move
+100214,2025-06-02,Department change
+100217,2021-04-05,Location change
+100217,2023-11-28,Lateral move
+100219,2026-01-10,Promotion
+100219,2026-01-29,Lateral move
+100220,2025-04-11,Promotion
+100224,2024-12-13,Lateral move
+100228,2024-03-10,Lateral move
+100229,2025-12-28,Location change
+100229,2025-12-28,Promotion
+100230,2025-09-17,Lateral move
+100230,2025-09-22,Promotion
+100231,2022-08-07,Lateral move
+100237,2023-02-19,Lateral move
+100238,2023-06-12,Lateral move
+100240,2023-12-27,Department change
+100243,2025-09-20,Promotion
+100244,2024-10-18,Promotion
+100245,2025-09-13,Lateral move
+100245,2025-11-07,Lateral move
+100247,2024-05-24,Location change
+100247,2025-05-29,Location change
+100251,2026-02-01,Promotion
+100252,2024-08-20,Location change
+100253,2025-11-23,Promotion
+100259,2024-12-08,Lateral move
+100261,2021-10-31,Lateral move
+100261,2023-05-26,Promotion
+100264,2025-10-30,Promotion
+100265,2025-11-04,Promotion
+100267,2026-01-16,Promotion
+100268,2025-05-05,Lateral move
+100270,2020-11-17,Promotion
+100271,2024-11-17,Promotion
+100272,2024-09-21,Promotion
+100275,2023-03-29,Department change
+100278,2026-01-31,Lateral move
+100279,2023-06-26,Promotion
+100279,2025-10-09,Promotion
+100283,2025-03-28,Department change
+100285,2021-03-20,Lateral move
+100287,2023-07-06,Lateral move
+100289,2023-10-11,Location change
+100291,2025-04-04,Lateral move
+100292,2024-03-05,Promotion
+100293,2025-07-07,Lateral move
+100294,2023-10-08,Promotion
+100294,2024-01-27,Location change
+100296,2025-07-03,Lateral move
+100298,2025-04-15,Promotion
+100299,2025-11-22,Promotion
+100299,2026-02-01,Lateral move
+100307,2025-09-11,Department change
+100309,2026-01-23,Promotion
+100310,2023-09-29,Lateral move
+100315,2023-05-02,Location change
+100315,2023-06-25,Location change
+100316,2021-04-16,Promotion
+100317,2023-07-30,Department change
+100318,2020-08-15,Location change
+100318,2022-01-26,Promotion
+100319,2024-07-08,Department change
+100320,2025-08-18,Department change
+100322,2021-05-18,Promotion
+100322,2022-09-03,Promotion
+100324,2023-10-20,Promotion
+100329,2024-11-28,Department change
+100331,2022-11-23,Location change
+100333,2024-03-06,Lateral move
+100335,2021-04-05,Lateral move
+100335,2021-09-17,Lateral move
+100344,2025-07-04,Promotion
+100344,2025-08-14,Promotion
+100349,2023-06-11,Promotion
